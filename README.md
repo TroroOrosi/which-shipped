@@ -28,6 +28,9 @@ One pair—`dot` in [PR #4492](https://github.com/lucide-icons/lucide/pull/4492)
 - **What was tested:** Two models guessing which revision maintainers shipped. This is not a test of whether AI can draw icons or write code.
 - **Automated PR notes:** Automated review notes on Lucide icon fixes—17 after setting aside notes saying a review could not run—focus mainly on tags, formatting, and mismatches with PR descriptions. They do not decide which drawing ships.
 - **Reading your score:** For one person, the first half and second half can differ by 2 or 3 questions by chance. If human scores across a larger sample stay under 55%, the question is difficult for people as well, and a low model score is not by itself evidence of a weak model eye.
+- **Some answers are not in the drawing:** In `blend` (#3105), `route` (#4729), and `shrimp` (#3613), the newer drawing is the older one turned or mirrored. `key` (#3111) was turned and redrawn. `trash` (#3141) and `link` (#5325) were replaced because another version was used more. Without those six, the same single pass was 27/64 and 30/64.
+- **Memory is not controlled:** Someone who already uses Lucide may remember one of the two drawings. The page does not ask, so a high score can be memory.
+- **20 questions are few:** Guessing alone gets 10 or more of 20 about 59% of the time. Beating a model here does not show that your eye is better. The counts do support one thing: do not let a vote from these two models settle which of two icon drawings to keep.
 - **What has been checked:** Automated browser runs verified the page at 1280px and 360px in both groups with zero console errors, zero horizontal overflow, zero outbound requests, and matching 20-item JSON exports. Real mobile handsets have not been tested yet, and no external human responses have been collected yet.
 
 ## Privacy
